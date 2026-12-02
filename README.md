@@ -1,5 +1,7 @@
 # drift_controls_kelp
-This repository contains all (draft) code, data, and figures associated with "_Sea urchin consumption of kelp controlled by the density of drift algae_". 
+This repository contains all code, data, and figures associated with "_Sea urchin consumption of kelp controlled by the density of drift algae_" published in _Ecological Applications_. It can be cited as:
+
+Randell, Z., C. Sheridan, J. Frey, M. Carr, and M. Novak. 2026. Sea urchin consumption of kelp controlled by the density of drift algae. _Ecological Applications_ 36(7): e70342. https://doi.org/10.1002/eap.70342
 
 ## Overview 
 Kelp forests can rapidly shift between diverse canopy-forming ecosystems and urchin-dominated barrens when grazing pressure intensifies. 
